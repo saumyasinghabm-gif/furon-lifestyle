@@ -27,7 +27,7 @@ document.querySelectorAll("[data-category]").forEach(card => {
 const form = document.getElementById("inquiryForm");
 const status = document.getElementById("formStatus");
 
-form.addEventListener("submit", event => {
+if (form && status) form.addEventListener("submit", event => {
   event.preventDefault();
   if (!form.reportValidity()) return;
 
