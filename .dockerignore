@@ -1,0 +1,10 @@
+.git
+.gitignore
+.vscode
+.idea
+README.md
+Dockerfile*
+docker-compose*.yml
+*.log
+Thumbs.db
+Desktop.ini

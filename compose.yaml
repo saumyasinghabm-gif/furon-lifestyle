@@ -1,0 +1,9 @@
+services:
+  website:
+    build:
+      context: .
+    image: furon-lifestyle:latest
+    container_name: furon-lifestyle
+    ports:
+      - "8080:80"
+    restart: unless-stopped
